@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Applications - TA Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <a href="admin-dashboard.html" class="logo">
+            <i class="fa-solid fa-graduation-cap"></i> <span>TA Connect <small style="color:var(--text-secondary); font-size: 0.8rem; font-weight: normal;">| Admin</small></span>
+        </a>
+        <nav>
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="publish-positions.html">Publish Positions</a>
+            <a href="manage-applications.html" class="active">Applications</a>
+            <a href="reports.html">Reports</a>
+            <a href="../home/login.html" class="btn btn-secondary" style="margin-left: 1.5rem; padding: 0.5rem 1rem;">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="flex justify-between align-center mb-4">
+            <h2>Manage Applications & Verify Eligibility</h2>
+            <div style="display: flex; gap: 1rem;">
+                <input type="text" placeholder="Search applicant..." style="width: 250px; padding: 0.5rem 1rem;">
+            </div>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Applicant</th>
+                        <th>Course</th>
+                        <th>CGPA</th>
+                        <th>Credits</th>
+                        <th>System Check</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>John Doe</strong></td>
+                        <td>CS 101</td>
+                        <td>3.8</td>
+                        <td>45</td>
+                        <td><span class="badge badge-approved"><i class="fa-solid fa-check"></i> Eligible</span></td>
+                        <td>
+                            <button class="btn btn-primary" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;" onclick="alert('Application verified and forwarded to Faculty.')">Forward to Faculty</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>Emily Chen</strong></td>
+                        <td>MATH 150</td>
+                        <td>2.9</td>
+                        <td>30</td>
+                        <td><span class="badge badge-rejected"><i class="fa-solid fa-xmark"></i> Low CGPA</span></td>
+                        <td>
+                            <button class="btn btn-secondary" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;" onclick="alert('Application rejected due to ineligibility.')">Reject</button>
+                            <button class="btn btn-primary" style="padding: 0.4rem 0.8rem; font-size: 0.85rem; background: #F59E0B;" onclick="alert('Exception granted.')">Override</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+</body>
+</html>

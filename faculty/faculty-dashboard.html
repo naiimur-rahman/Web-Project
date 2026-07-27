@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Dashboard - TA Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <a href="faculty-dashboard.html" class="logo">
+            <i class="fa-solid fa-graduation-cap"></i> <span>TA Connect <small style="color:var(--text-secondary); font-size: 0.8rem; font-weight: normal;">| Faculty</small></span>
+        </a>
+        <nav>
+            <a href="faculty-dashboard.html" class="active">Dashboard</a>
+            <a href="applicant-list.html">Applicants</a>
+            <a href="../home/login.html" class="btn btn-secondary" style="margin-left: 1.5rem; padding: 0.5rem 1rem;">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <h2>Welcome, Dr. Turing</h2>
+            <p>Manage TA applications for your courses.</p>
+        </div>
+        
+        <div class="dashboard-grid">
+            <a href="applicant-list.html" class="card action-card">
+                <i class="fa-solid fa-users"></i>
+                <h3>Review Applicants</h3>
+                <p>View and evaluate students who have applied to be a TA for your courses.</p>
+            </a>
+            
+            <a href="schedule-interview.html" class="card action-card">
+                <i class="fa-solid fa-calendar-plus"></i>
+                <h3>Schedule Interviews</h3>
+                <p>Set up interview times with promising candidates.</p>
+            </a>
+
+            <a href="evaluations.html" class="card action-card">
+                <i class="fa-solid fa-clipboard-check"></i>
+                <h3>Submit Evaluations</h3>
+                <p>Provide end-of-semester performance reviews for your TAs.</p>
+            </a>
+            
+            <a href="report-tas.html" class="card action-card">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <h3>Report Issue</h3>
+                <p>File a report regarding TA disciplinary or performance issues.</p>
+            </a>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports - TA Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <a href="admin-dashboard.html" class="logo">
+            <i class="fa-solid fa-graduation-cap"></i> <span>TA Connect <small style="color:var(--text-secondary); font-size: 0.8rem; font-weight: normal;">| Admin</small></span>
+        </a>
+        <nav>
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="reports.html" class="active">Reports</a>
+            <a href="../home/login.html" class="btn btn-secondary" style="margin-left: 1.5rem; padding: 0.5rem 1rem;">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Departmental Hiring Reports</h2>
+        
+        <div class="table-container mt-4">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Department</th>
+                        <th>Total Openings</th>
+                        <th>Filled</th>
+                        <th>Fulfillment Rate</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Computer Science</td>
+                        <td>40</td>
+                        <td>35</td>
+                        <td>87.5%</td>
+                    </tr>
+                    <tr>
+                        <td>Mathematics</td>
+                        <td>25</td>
+                        <td>20</td>
+                        <td>80.0%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+</body>
+</html>

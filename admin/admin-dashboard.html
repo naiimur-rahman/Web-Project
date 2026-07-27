@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - TA Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <a href="admin-dashboard.html" class="logo">
+            <i class="fa-solid fa-graduation-cap"></i> <span>TA Connect <small style="color:var(--text-secondary); font-size: 0.8rem; font-weight: normal;">| Admin</small></span>
+        </a>
+        <nav>
+            <a href="admin-dashboard.html" class="active">Dashboard</a>
+            <a href="reports.html">Reports</a>
+            <a href="../home/login.html" class="btn btn-secondary" style="margin-left: 1.5rem; padding: 0.5rem 1rem;">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <h2>System Administration</h2>
+            <p>Overview of TA assignments and departmental reports.</p>
+        </div>
+        
+        <div class="dashboard-grid">
+            <a href="publish-positions.html" class="card action-card">
+                <i class="fa-solid fa-plus-circle"></i>
+                <h3>Publish Positions</h3>
+                <p>Create and publish new TA opportunities.</p>
+            </a>
+            
+            <a href="manage-applications.html" class="card action-card">
+                <i class="fa-solid fa-user-check"></i>
+                <h3>Verify Eligibility</h3>
+                <p>Review applications and check CGPA/credits before faculty review.</p>
+            </a>
+
+            <div class="card" style="text-align: center;">
+                <h3 style="font-size: 2.5rem; color: var(--primary-color);">42</h3>
+                <p style="color: var(--text-secondary);">Open Positions</p>
+            </div>
+            
+            <a href="reports.html" class="card action-card">
+                <i class="fa-solid fa-chart-line"></i>
+                <h3>View Reports</h3>
+                <p>Generate statistical reports on hiring trends across departments.</p>
+            </a>
+            
+            <a href="generate-appointment-letter.html" class="card action-card">
+                <i class="fa-solid fa-file-signature"></i>
+                <h3>Generate Letters</h3>
+                <p>Review faculty selections and generate official appointment letters.</p>
+            </a>
+        </div>
+    </main>
+</body>
+</html>

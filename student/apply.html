@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply for TA - TA Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <a href="student-dashboard.html" class="logo">
+            <i class="fa-solid fa-graduation-cap"></i> <span>TA Connect <small style="color:var(--text-secondary); font-size: 0.8rem; font-weight: normal;">| Student</small></span>
+        </a>
+        <nav>
+            <a href="student-dashboard.html">Dashboard</a>
+            <a href="available-positions.html" class="active">Positions</a>
+            <a href="application-status.html">Status</a>
+            <a href="../home/login.html" class="btn btn-secondary" style="margin-left: 1.5rem; padding: 0.5rem 1rem;">Logout</a>
+        </nav>
+    </header>
+
+    <main style="justify-content: center; align-items: center;">
+        <div class="card" style="width: 100%; max-width: 700px;">
+            <div class="mb-4">
+                <a href="available-positions.html" style="color: var(--text-secondary); text-decoration: none;"><i class="fa-solid fa-arrow-left"></i> Back to Positions</a>
+            </div>
+            <h2 style="margin-bottom: 1.5rem;">Apply for TA Position: CS 101</h2>
+            
+            <div style="background-color: rgba(16, 185, 129, 0.1); border: 1px solid #10B981; border-radius: 8px; padding: 1rem; margin-bottom: 1.5rem; display: flex; gap: 1rem; align-items: center;">
+                <i class="fa-solid fa-check-circle" style="color: #10B981; font-size: 1.5rem;"></i>
+                <div>
+                    <strong style="color: #6EE7B7;">Automatic Eligibility Check Passed</strong>
+                    <p style="font-size: 0.9rem; margin-top: 0.25rem;">Your profile indicates a CGPA > 3.0 and sufficient credits. You are eligible to apply.</p>
+                </div>
+            </div>
+
+            <form action="application-status.html">
+                <div class="flex gap-4">
+                    <div class="form-group" style="flex: 1;">
+                        <label for="fname">First Name</label>
+                        <input type="text" id="fname" value="John" required>
+                    </div>
+                    <div class="form-group" style="flex: 1;">
+                        <label for="lname">Last Name</label>
+                        <input type="text" id="lname" value="Doe" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="lab">Preferred Lab Sections</label>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-top: 0.5rem;">
+                        <label style="font-weight: normal; font-size: 0.9rem;"><input type="checkbox"> Section A (Mon 10am)</label>
+                        <label style="font-weight: normal; font-size: 0.9rem;"><input type="checkbox"> Section B (Wed 2pm)</label>
+                        <label style="font-weight: normal; font-size: 0.9rem;"><input type="checkbox"> Section C (Fri 2pm)</label>
+                        <label style="font-weight: normal; font-size: 0.9rem;"><input type="checkbox"> No Preference</label>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="statement">Statement of Interest</label>
+                    <textarea id="statement" rows="3" required></textarea>
+                </div>
+                
+                <div class="flex gap-4">
+                    <div class="form-group" style="flex: 1;">
+                        <label for="cv">Upload CV (PDF)</label>
+                        <input type="file" id="cv" style="padding: 0.5rem;" required>
+                    </div>
+                    <div class="form-group" style="flex: 1;">
+                        <label for="projects">Link to Projects/Achievements</label>
+                        <input type="url" id="projects" placeholder="e.g. GitHub or Portfolio link">
+                    </div>
+                </div>
+                <div class="flex justify-between mt-4">
+                    <a href="available-positions.html" class="btn btn-secondary">Cancel</a>
+                    <button type="submit" class="btn btn-primary">Submit Application</button>
+                </div>
+            </form>
+        </div>
+    </main>
+</body>
+</html>

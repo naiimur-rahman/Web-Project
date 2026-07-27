@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Score Interview - TA Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <a href="faculty-dashboard.html" class="logo">
+            <i class="fa-solid fa-graduation-cap"></i> <span>TA Connect <small style="color:var(--text-secondary); font-size: 0.8rem; font-weight: normal;">| Faculty</small></span>
+        </a>
+        <nav>
+            <a href="faculty-dashboard.html">Dashboard</a>
+            <a href="applicant-list.html" class="active">Applicants</a>
+            <a href="evaluations.html">Evaluations</a>
+            <a href="../home/login.html" class="btn btn-secondary" style="margin-left: 1.5rem; padding: 0.5rem 1rem;">Logout</a>
+        </nav>
+    </header>
+
+    <main style="justify-content: center; align-items: center;">
+        <div class="card" style="width: 100%; max-width: 600px;">
+            <div class="mb-4">
+                <a href="applicant-list.html" style="color: var(--text-secondary); text-decoration: none;"><i class="fa-solid fa-arrow-left"></i> Back to Applicants</a>
+            </div>
+            
+            <h2 style="margin-bottom: 1.5rem;">Score Interview: John Doe</h2>
+            
+            <form action="applicant-list.html">
+                <div class="form-group">
+                    <label>Technical Knowledge (1-10)</label>
+                    <input type="number" min="1" max="10" required>
+                </div>
+                <div class="form-group">
+                    <label>Communication Skills (1-10)</label>
+                    <input type="number" min="1" max="10" required>
+                </div>
+                <div class="form-group">
+                    <label>Availability & Attitude (1-10)</label>
+                    <input type="number" min="1" max="10" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="notes">Interview Notes</label>
+                    <textarea id="notes" rows="3" placeholder="General observations..."></textarea>
+                </div>
+
+                <div class="flex justify-between mt-4">
+                    <a href="applicant-list.html" class="btn btn-secondary">Cancel</a>
+                    <button type="submit" class="btn btn-success" onclick="alert('Interview Score Saved!')">Save Score</button>
+                </div>
+            </form>
+        </div>
+    </main>
+</body>
+</html>

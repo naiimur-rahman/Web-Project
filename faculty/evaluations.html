@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Evaluations - TA Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <a href="faculty-dashboard.html" class="logo">
+            <i class="fa-solid fa-graduation-cap"></i> <span>TA Connect <small style="color:var(--text-secondary); font-size: 0.8rem; font-weight: normal;">| Faculty</small></span>
+        </a>
+        <nav>
+            <a href="faculty-dashboard.html">Dashboard</a>
+            <a href="applicant-list.html">Applicants</a>
+            <a href="evaluations.html" class="active">Evaluations</a>
+            <a href="../home/login.html" class="btn btn-secondary" style="margin-left: 1.5rem; padding: 0.5rem 1rem;">Logout</a>
+        </nav>
+    </header>
+
+    <main style="justify-content: center; align-items: center;">
+        <div class="card" style="width: 100%; max-width: 700px;">
+            <div class="mb-4">
+                <a href="faculty-dashboard.html" style="color: var(--text-secondary); text-decoration: none;"><i class="fa-solid fa-arrow-left"></i> Back to Dashboard</a>
+            </div>
+            <h2 style="margin-bottom: 1.5rem;">Semester Performance Evaluation</h2>
+            
+            <form action="faculty-dashboard.html">
+                <div class="form-group">
+                    <label for="ta_select">Select TA</label>
+                    <select id="ta_select" required>
+                        <option value="">-- Select a TA --</option>
+                        <option>Jane Smith (CS 101)</option>
+                        <option>Mark Johnson (CS 301)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Performance Ratings</label>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 0.5rem;">
+                        <div>
+                            <label style="font-size: 0.9rem; font-weight: normal;">Punctuality</label>
+                            <select><option>Excellent</option><option>Good</option><option>Needs Improvement</option></select>
+                        </div>
+                        <div>
+                            <label style="font-size: 0.9rem; font-weight: normal;">Grading Quality</label>
+                            <select><option>Excellent</option><option>Good</option><option>Needs Improvement</option></select>
+                        </div>
+                        <div>
+                            <label style="font-size: 0.9rem; font-weight: normal;">Student Interaction</label>
+                            <select><option>Excellent</option><option>Good</option><option>Needs Improvement</option></select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="comments">Overall Comments</label>
+                    <textarea id="comments" rows="4" placeholder="Provide qualitative feedback on their performance..." required></textarea>
+                </div>
+
+                <div class="flex justify-between mt-4">
+                    <a href="faculty-dashboard.html" class="btn btn-secondary">Cancel</a>
+                    <button type="submit" class="btn btn-primary" onclick="alert('Evaluation Submitted Successfully!')">Submit Evaluation</button>
+                </div>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
